@@ -26,6 +26,7 @@
 3. Screen-space Ambient Occlusion (SSAO)
 4. Screen-space Local Reflections (SSLR)
 5. Post process chains
+6. Separated Render and Engine thread.
 
 ### Tools:
 1. Game editor
