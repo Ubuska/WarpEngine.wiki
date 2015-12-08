@@ -28,5 +28,10 @@
 5. Post process chains
 6. Separated Render and Engine thread.
 
+### Memory:
+1. Memory Manager (stack, offset) [Game Engine Architecture]
+2. Asynchronous file management
+3. Texture streaming
+
 ### Tools:
 1. Game editor
